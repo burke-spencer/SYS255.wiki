@@ -16,4 +16,4 @@ In this lab we set up active directory and configured the DNS and default gatewa
 
 -Lab 03 - 9/20/22
 
-In this lab we configured our dchp01 VM's on vcenter and added them to the domain controller so they were all linked into the same network. We first had to set the IP on dhcp01 and then we had to configure it on the wks01. We then pinged the dhcp01 vm from the wks01 just to make sure it was online. I then tried to set up SSH but after hours of getting port 22 errors, I had to just finish the lab and try and work around it.
+In this lab we configured our dchp01 VM's on vcenter and added them to the domain controller so they were all linked into the same network. We first had to set the static IP on dhcp01 by using the 'nmtui' command and then we had to configure it on the wks01. We then pinged the dhcp01 vm from the wks01 just to make sure it was online. I then tried to set up SSH but after hours of getting port 22 errors, I had to just finish the lab and try and work around it.
