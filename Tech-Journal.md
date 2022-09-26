@@ -17,3 +17,7 @@ In this lab we set up active directory and configured the DNS and default gatewa
 -Lab 03 - 9/20/22
 
 In this lab we configured our dchp01 VM's on vcenter and added them to the domain controller so they were all linked into the same network. We first had to set the static IP on dhcp01 by using the 'nmtui' command and then we had to configure it on the wks01. We then pinged the dhcp01 vm from the wks01 just to make sure it was online. I then tried to set up SSH but after hours of getting port 22 errors, I had to just finish the lab and try and work around it.
+
+-Lab 04 - 9/26/22
+
+In this lab we configured our dhcp servers on vcenter so that we could assign a dynamic IP to our vms, we started by starting an ssh session from ad01 to dhcp01 we then configured the text file using the command "vi /etc/dhcp/dchpd.conf" and shift+i puts you in insert, shift+q exits you from typing mode, and :wq is what you type after alt+: to exit the text editor, if we didnt change that text file, the dhcp system wouldnt know the information it needs to function properly. Then we started the dhcp services by using "systemctl start dhcpd" and "systemctl status dhcpd" to check if it was online. Then finally on wks01, we had to go to IPv4 settings and change the IP assignment to dynamic instead of static.
