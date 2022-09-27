@@ -21,3 +21,6 @@ In this lab we configured our dchp01 VM's on vcenter and added them to the domai
 -Lab 04 - 9/26/22
 
 In this lab we configured our dhcp servers on vcenter so that we could assign a dynamic IP to our vms, we started by starting an ssh session from ad01 to dhcp01 we then configured the text file using the command "vi /etc/dhcp/dchpd.conf" and shift+i puts you in insert, shift+q exits you from typing mode, and :wq is what you type after shift+: to exit the text editor, if we didnt change that text file, the dhcp system wouldnt know the information it needs to function properly. Then we started the dhcp services by using "systemctl start dhcpd" and "systemctl status dhcpd" to check if it was online. Then finally on wks01, we had to go to IPv4 settings and change the IP assignment to dynamic instead of static.
+
+-Securing SSH - 9/27/22
+ I changed the "PermitRootLogin" line from yes to no to disabled root log in and restarted the file. I retried the process and commented out the line and all of that but still no luck so then I tried another method and I did echo "DenyUsers root" > /etc/ssh/sshd_config and I can no longer ssh in as root so all worked out in the end as it blocks the ability to log in to SSH via the root user.
