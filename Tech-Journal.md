@@ -30,4 +30,4 @@ I had some troubles with this lab but I got the basics of it down. First you hav
 To change what groups can access a file do "chgrp {group name} /directory name/filename"
 To change who owns a group do "chgrp {group name} /{directory name}"
 To change a users group to "chgrp {user} {group}"
-To change specific access for a group do "chmod group+wrx (write, read, execute) /group
+To change specific access for a group do "chmod g+wrx (write, read, execute) /group
