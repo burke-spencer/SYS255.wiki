@@ -24,3 +24,10 @@ In this lab we configured our dhcp servers on vcenter so that we could assign a 
 
 -Securing SSH - 9/27/22
  I changed the "PermitRootLogin" line from yes to no to disabled root log in and restarted the file. I retried the process and commented out the line and all of that but still no luck so then I tried another method and I did echo "DenyUsers root" > /etc/ssh/sshd_config and I can no longer ssh in as root so all worked out in the end as it blocks the ability to log in to SSH as the root user.
+
+-File Perms - 9/27/22
+I had some troubles with this lab but I got the basics of it down. First you have to make new users, then make a group, set the user in that group, and make directories, or there's no where for files to go. 
+To change what groups can access a file do "chgrp {group name} /directory name/filename"
+To change who owns a group do "chgrp {group name} /{directory name}"
+To change a users group to "chgrp {user} {group}"
+To change specific access for a group do "chmod group+wrx (write, read, execute) /group
