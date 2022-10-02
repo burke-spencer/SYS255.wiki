@@ -31,3 +31,8 @@ To change what groups can access a file do "chgrp {group name} /directory name/f
 To change who owns a group do "chgrp {group name} /{directory name}"
 To change a users group to "chgrp {user} {group}"
 To change specific access for a group do "chmod g+wrx (write, read, execute) /group
+
+-Lab 5 - 10/2/22
+In this lab we set up group policies using server manager on our ad01 machines, we made organizational units and made groups and new users and set policies for these users.
+
+For the first step in my exam, it will be setting up the firewall, which starts by powering on and then setting the LAN and WAN, then assigning the correct interfaces in the console, then assign the IPs (10.0.5.X), then assign the LAN to the wks01 machine and configure pfsense after assigning a static IP of 10.0.5.X, after I change the name of the machine of course. PFsense is the firewall so the login is fw01-burke, domain is burke.local, and 8.8.8.8 for dns, and remember to check RFC1918 networks for "Block private networks from entering via WAN" then check connectivity and it should be all up and running, then you can do dhcp.
