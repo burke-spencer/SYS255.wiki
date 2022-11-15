@@ -54,26 +54,26 @@ Next do yum-config-manager --disable remi-php54
 then yum-config-manager --enable remi-php73
 
 Third do, # yum -y install httpd
-# yum -y install mariadb-server mariadb-client
-# yum install php php-mysql php-pdo php-gd php-mbstring php-xml php-intl texlive
+ yum -y install mariadb-server mariadb-client
+ yum install php php-mysql php-pdo php-gd php-mbstring php-xml php-intl texlive
 
-Then do, # systemctl start httpd
-# systemctl enable httpd
-# systemctl start mariadb
-# systemctl enable mariadb
+Then do,  systemctl start httpd
+ systemctl enable httpd
+ systemctl start mariadb
+ systemctl enable mariadb
 
 Then, # mysql_secure_installation and # systemctl restart httpd
 
-Then do, # tar xf  mediawiki*.tar.gz 
-# mv mediawiki-1.32.0/* /var/www/html/
+Then do, tar xf  mediawiki*.tar.gz 
+ mv mediawiki-1.32.0/* /var/www/html/
 
 Then, # mysql -u root -p 
 
 Then on the MySQL do 
-# CREATE DATABASE media_wiki;
-# CREATE USER 'media_wiki'@'localhost' identified by 'mysecurepassword';
-# GRANT ALL PRIVILEGES on media_wiki.* to 'media_wiki’@'localhost';
-# quit;
+CREATE DATABASE media_wiki;
+ CREATE USER 'media_wiki'@'localhost' identified by 'mysecurepassword';
+ GRANT ALL PRIVILEGES on media_wiki.* to 'media_wiki’@'localhost';
+ quit;
 
 Then follow the gui, 
 
