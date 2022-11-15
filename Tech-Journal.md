@@ -46,3 +46,37 @@ In this assignment, the DHCP servers were stolen so we had to configure a DHCP s
 
 -Web Server - 11/1
 In this lab we set up and configured our web02 VM so that we could have a web server and logs assosciated with them. First we started by installing httpd by running sudo yum install httpd then adding the ports and services to the firewall, then changing the config files so we could have text and not the default apache page, next we installed php and made a second page that had a script we made counting down from 10, we then joined it to the domain after we installed realmd so active directory would be updated by running the commands "sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd" and "realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local" and then "realm list" and you have successfully set up a web server for your domain.
+
+-Linux assessment 11/15
+First, do yum -y install http://rpms.remirepo.net/enterprise/remi-release-7.rpm then do yum install epel-release
+
+Next do yum-config-manager --disable remi-php54
+then yum-config-manager --enable remi-php73
+
+Third do, # yum -y install httpd
+# yum -y install mariadb-server mariadb-client
+# yum install php php-mysql php-pdo php-gd php-mbstring php-xml php-intl texlive
+
+Then do, # systemctl start httpd
+# systemctl enable httpd
+# systemctl start mariadb
+# systemctl enable mariadb
+
+Then, # mysql_secure_installation and # systemctl restart httpd
+
+Then do, # tar xf  mediawiki*.tar.gz 
+# mv mediawiki-1.32.0/* /var/www/html/
+
+Then, # mysql -u root -p 
+
+Then on the MySQL do 
+# CREATE DATABASE media_wiki;
+# CREATE USER 'media_wiki'@'localhost' identified by 'mysecurepassword';
+# GRANT ALL PRIVILEGES on media_wiki.* to 'media_wiki’@'localhost';
+# quit;
+
+Then follow the gui, 
+
+Then do # scp /path-to/LocalSettings.php remote-server:/var/www/html/ 
+
+and everything should be installed
