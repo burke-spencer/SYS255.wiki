@@ -46,5 +46,3 @@ In this assignment, the DHCP servers were stolen so we had to configure a DHCP s
 
 -Web Server - 11/1
 In this lab we set up and configured our web02 VM so that we could have a web server and logs assosciated with them. First we started by installing httpd by running sudo yum install httpd then adding the ports and services to the firewall, then changing the config files so we could have text and not the default apache page, next we installed php and made a second page that had a script we made counting down from 10, we then joined it to the domain after we installed realmd so active directory would be updated by running the commands "sudo yum install -y realmd samba samba-common oddjob oddjob-mkhomedir sssd" and "realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local" and then "realm list" and you have successfully set up a web server for your domain.
-
-[Untitled document (6).docx](https://github.com/burke-spencer/SYS255/files/10016971/Untitled.document.6.docx)
